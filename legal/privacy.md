@@ -19,7 +19,7 @@ Everything below is saved only in your browser's local storage on this device. I
 - **Goals:** your daily calorie, protein, carb and fat goals, and the goals each day was scored against.
 - **Goal calculator details (optional):** if you use "Calculate my goals", the sex, age, height, weight, activity level and priority you entered, so the form is filled in next time.
 - **Recent foods and My foods:** foods you logged recently, and foods you scanned, typed in or built yourself.
-- **Settings:** light or dark appearance, whether you've seen the welcome tour and the privacy notice.
+- **Settings:** light or dark appearance, whether food suggestions are shown on Home, and whether you've seen the welcome tour and the privacy notice.
 - **Downloaded menu data and opening hours:** a copy of the latest menu and campus hours, so the app works offline.
 
 If you uninstall the app or clear this site's data in your browser, all of this is deleted.
